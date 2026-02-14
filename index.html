@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Route des Vins - Restaurant Français & Bar à Vins Premium | Lomé, Togo</title>
+  <meta name="description" content="Découvrez La Route des Vins, restaurant français haut de gamme à Lomé. Cave exceptionnelle, cuisine raffinée, ambiance élégante. Réservez votre table." />
+  <meta name="keywords" content="restaurant vins Lomé, restaurant français Lomé, bar à vins Togo, gastronomie française Lomé, restaurant haut de gamme Lomé" />
+  
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Cormorant+Garant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#8B1538",
+            "primary-light": "#A41D4A",
+            "primary-dark": "#6B0F2A",
+            accent: "#D4AF37",
+            "accent-light": "#E5C976",
+            "accent-dark": "#B8941F",
+            "bg-dark": "#0F0A0C",
+            "bg-card": "#1A1214",
+            "text-primary": "#F5F1ED",
+            "text-secondary": "#CFC5BD",
+            "text-muted": "#8B7D73",
+          },
+          fontFamily: {
+            display: ["Playfair Display", "serif"],
+            elegant: ["Cormorant Garant", "serif"],
+            sans: ["Inter", "sans-serif"],
+          },
+        },
+      },
+    }
+  </script>
+  
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0F0A0C;
+      color: #F5F1ED;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif; }
+    .font-elegant { font-family: 'Cormorant Garant', serif; }
+    
+    /* Scrollbar personnalisée */
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #0F0A0C; }
+    ::-webkit-scrollbar-thumb { background: #8B1538; border-radius: 5px; }
+    ::-webkit-scrollbar-thumb:hover { background: #A41D4A; }
+    
+    /* Animations */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .animate-fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+    .animate-fade-in { animation: fadeIn 0.6s ease-out forwards; }
+    
+    /* Gradient overlay */
+    .gradient-overlay {
+      background: linear-gradient(to bottom, rgba(15,10,12,0) 0%, rgba(15,10,12,0.7) 50%, rgba(15,10,12,0.95) 100%);
+    }
+    
+    /* Bouton WhatsApp flottant */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 1000;
+      width: 60px;
+      height: 60px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+    }
+    
+    /* Menu card hover effect */
+    .menu-card {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .menu-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(139, 21, 56, 0.3);
+    }
+    
+    /* Wine card effect */
+    .wine-card-image {
+      position: relative;
+      overflow: hidden;
+    }
+    .wine-card-image img {
+      transition: transform 0.6s ease;
+    }
+    .wine-card:hover .wine-card-image img {
+      transform: scale(1.15);
+    }
+    
+    /* Section reveal */
+    .section-hidden {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.8s ease;
+    }
+    .section-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    /* Formulaire */
+    input, textarea, select {
+      background: #1A1214;
+      border: 1px solid #3D2B2E;
+      color: #F5F1ED;
+      transition: all 0.3s ease;
+    }
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: #8B1538;
+      box-shadow: 0 0 0 3px rgba(139, 21, 56, 0.1);
+    }
+    
+    /* Badge */
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Bouton WhatsApp flottant -->
+  <a href="https://wa.me/22822208515" target="_blank" class="whatsapp-float" aria-label="Contactez-nous sur WhatsApp">
+    <svg width="32" height="32" fill="white" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+  </a>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <div class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-accent text-4xl">wine_bar</span>
+          <div class="hidden sm:block">
+            <h1 class="text-white text-xl font-display font-bold tracking-tight">La Route des Vins</h1>
+            <p class="text-accent text-xs font-elegant">Excellence Gastronomique</p>
+          </div>
+        </div>
+        
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="#accueil" class="nav-link text-white hover:text-accent transition-colors font-medium">Accueil</a>
+          <a href="#menu" class="nav-link text-white hover:text-accent transition-colors font-medium">Menu</a>
+          <a href="#reservations" class="nav-link text-white hover:text-accent transition-colors font-medium">Réservations</a>
+          <a href="#galerie" class="nav-link text-white hover:text-accent transition-colors font-medium">Galerie</a>
+          <a href="#about" class="nav-link text-white hover:text-accent transition-colors font-medium">À propos</a>
+          <a href="#contact" class="nav-link text-white hover:text-accent transition-colors font-medium">Contact</a>
+        </div>
+        
+        <div class="hidden md:block">
+          <a href="#reservations" class="bg-primary hover:bg-primary-light text-white px-6 py-2.5 rounded-lg font-bold transition-all shadow-lg hover:shadow-primary/50 hover:scale-105">
+            Réserver
+          </a>
+        </div>
+        
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-text-primary hover:text-accent">
+          <span class="material-symbols-outlined text-3xl">menu</span>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-bg-dark/95 backdrop-blur-lg border-t border-primary/20">
+      <div class="px-4 py-6 space-y-4">
+        <a href="#accueil" class="block text-white hover:text-accent text-lg font-medium py-2 border-b border-white/10">Accueil</a>
+        <a href="#menu" class="block text-white hover:text-accent text-lg font-medium py-2 border-b border-white/10">Menu</a>
+        <a href="#reservations" class="block text-white hover:text-accent text-lg font-medium py-2 border-b border-white/10">Réservations</a>
+        <a href="#galerie" class="block text-white hover:text-accent text-lg font-medium py-2 border-b border-white/10">Galerie</a>
+        <a href="#about" class="block text-white hover:text-accent text-lg font-medium py-2 border-b border-white/10">À propos</a>
+        <a href="#contact" class="block text-white hover:text-accent text-lg font-medium py-2">Contact</a>
+        <a href="#reservations" class="block bg-primary text-white text-center py-3 rounded-lg font-bold mt-4">Réserver</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="accueil" class="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img alt="Cave à vins luxueuse" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBtpwo5hrULHpRXmOeZCk8eeV7r0cZdEGkfobnlwDn-FvNLf4QwaxbUBWMSrdQngRevU8mYrqUgcsaEVDWvEKBQc-pDVUq2hweaehy4Docs9sM288gFEKstcsqy5TNXBB_8IZfCfwQqY3xBGekcIF-QfYm2XaD1MRdiFlxVmUHOFRhneZE_A0mBhWKbeJIB-_XHQp5nzQe-Ql-b8XLbuM7SHGA_tNUBhCMgJWy3yZY5UNhl8NDhslGPHzrqT0Jb0HI1i-1J0leHA" />
+      <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-bg-dark"></div>
+    </div>
+    
+    <div class="relative z-10 text-center px-4 max-w-5xl mx-auto animate-fade-in-up">
+      <div class="w-20 h-[2px] bg-accent mx-auto mb-6"></div>
+      <p class="text-accent uppercase tracking-[0.3em] text-sm md:text-base font-bold mb-4">Bienvenue à Lomé</p>
+      <h1 class="text-6xl md:text-8xl lg:text-9xl font-display font-black text-white leading-[1.1] tracking-tight mb-6 drop-shadow-2xl">
+        La Route des Vins
+      </h1>
+      <p class="text-2xl md:text-3xl lg:text-4xl font-elegant italic text-text-secondary mb-12">
+        Excellence Gastronomique & Œnologique
+      </p>
+      <div class="flex flex-col sm:flex-row gap-5 justify-center items-center">
+        <a href="#menu" class="group px-10 py-4 border-2 border-white/40 hover:border-accent hover:bg-accent/10 text-white rounded-lg backdrop-blur-sm transition-all duration-300 font-semibold tracking-wide min-w-[220px] flex items-center justify-center gap-2">
+          Voir la carte
+          <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+        </a>
+        <a href="#reservations" class="px-10 py-4 bg-primary hover:bg-primary-light text-white rounded-lg shadow-2xl shadow-primary/30 transition-all duration-300 font-bold tracking-wide min-w-[220px] hover:scale-105 active:scale-95">
+          👉 Réserver une table
+        </a>
+      </div>
+    </div>
+    
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <span class="material-symbols-outlined text-4xl text-white/60">keyboard_arrow_down</span>
+    </div>
+  </section>
+
+  <!-- Section À propos -->
+  <section id="about" class="py-24 md:py-32 px-4 sm:px-6 lg:px-8 bg-bg-card relative section-hidden">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-center">
+        <!-- Texte -->
+        <div class="order-2 lg:order-1">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="h-[2px] w-16 bg-accent"></span>
+            <span class="text-accent uppercase tracking-[0.2em] text-sm font-bold">Notre Histoire</span>
+          </div>
+          <h2 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white leading-[1.2] mb-8">
+            Une fusion entre<br/>
+            <span class="text-primary italic">Hospitalité Togolaise</span><br/>
+            et <span class="text-accent italic">Savoir-faire Français</span>
+          </h2>
+          <div class="space-y-6 text-text-secondary text-lg leading-relaxed font-light">
+            <p>
+              Au cœur de Lomé, <strong class="text-white font-semibold">La Route des Vins</strong> est né d'une passion : celle de faire découvrir l'excellence de la gastronomie française et la richesse des grands crus dans un cadre chaleureux et raffiné.
+            </p>
+            <p>
+              Notre chef orchestre une symphonie de saveurs où les produits locaux frais se marient harmonieusement avec les techniques culinaires françaises les plus nobles. Chaque plat est une invitation au voyage gustatif.
+            </p>
+            <p>
+              Notre cave, comptant plus de <strong class="text-accent font-semibold">300 références</strong> soigneusement sélectionnées, vous propose un tour du monde œnologique : Bordeaux, Bourgogne, Toscane, Rioja, et bien d'autres terroirs d'exception.
+            </p>
+          </div>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 mt-12">
+            <div class="flex flex-col gap-3 group cursor-default">
+              <span class="material-symbols-outlined text-accent text-6xl transition-transform group-hover:scale-110">restaurant</span>
+              <h3 class="text-white font-bold text-xl">Cuisine Raffinée</h3>
+              <p class="text-sm text-text-muted leading-relaxed">Produits locaux frais et importations de premier choix</p>
+            </div>
+            <div class="flex flex-col gap-3 group cursor-default">
+              <span class="material-symbols-outlined text-accent text-6xl transition-transform group-hover:scale-110">wine_bar</span>
+              <h3 class="text-white font-bold text-xl">Cave Grand Cru</h3>
+              <p class="text-sm text-text-muted leading-relaxed">+300 références de vins du monde entier</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Images -->
+        <div class="relative order-1 lg:order-2 h-[500px] md:h-[650px]">
+          <div class="absolute top-0 right-0 w-4/5 h-3/5 rounded-2xl overflow-hidden shadow-2xl border border-white/10 z-10">
+            <img alt="Intérieur du restaurant" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH5-x4TyGosaLfpv2TgebAvDKVkWX2zI3ECzKBfuXMN2PLHLLeO8vmk54sm6ELnsK2KW2qmKcCITSK8P0xZ43r681IVltB0P-xmd5IGwn87Fh6FbGKX7reThTWYwb1wU1uzjYXf6O77VxzfG7kVopEn5k1PPIL7rlDAY5Ki5vDZSIm9Jvp3FbXSWfN5mGDLXxpVIHQbqP39r6x3a0B9pcDUBg6vwYphdB2WsV68FZaihm8ydhRyKG_8Chkod0cUuVfZxZjEucZAQ" />
+          </div>
+          <div class="absolute bottom-0 left-0 w-3/4 h-3/5 rounded-2xl overflow-hidden shadow-2xl border border-white/10 z-20">
+            <img alt="Plats gastronomiques" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhaBoJ0grzdIZL6I55zXHRmVRe6KcvNg9PC13QmtxMloKDBa875FISyk7V7uwb4KchtsPYyk4IeA8TRHyBHCVwRltb_0ZgjL0XT8b2MSPDdmLwZiZFlS1C_rk48SEm3qHoXagnyqs8vsmjF8SjF53fgEw4WX0C4eXdicQN5PJAk3t6mRhvQTnQKIjnbbqwmHI-poy98oFi_OG8NjU8cSpTeaJbkjKhAFUvMe2uyz007JCFZXfKGvUqT6oSRQtvjkz5PZZGfwZ3fg" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Menu -->
+  <section id="menu" class="py-24 md:py-32 px-4 sm:px-6 lg:px-8 bg-bg-dark section-hidden">
+    <div class="max-w-7xl mx-auto">
+      <!-- Titre -->
+      <div class="text-center mb-20">
+        <span class="text-accent uppercase tracking-[0.3em] text-sm font-bold block mb-4">Notre Carte</span>
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">Menu Gastronomique</h2>
+        <p class="text-text-secondary max-w-3xl mx-auto text-lg leading-relaxed">
+          Découvrez notre sélection de plats raffinés et notre cave exceptionnelle. Tous nos prix sont affichés en FCFA.
+        </p>
+      </div>
+
+      <!-- Onglets Menu -->
+      <div class="flex flex-wrap justify-center gap-4 mb-16">
+        <button onclick="showMenuCategory('vins')" class="menu-tab-btn active px-8 py-3 rounded-full font-semibold transition-all" data-category="vins">
+          🍷 Vins
+        </button>
+        <button onclick="showMenuCategory('plats')" class="menu-tab-btn px-8 py-3 rounded-full font-semibold transition-all" data-category="plats">
+          🍽️ Plats
+        </button>
+        <button onclick="showMenuCategory('fromages')" class="menu-tab-btn px-8 py-3 rounded-full font-semibold transition-all" data-category="fromages">
+          🧀 Fromages
+        </button>
+        <button onclick="showMenuCategory('charcuteries')" class="menu-tab-btn px-8 py-3 rounded-full font-semibold transition-all" data-category="charcuteries">
+          🥓 Charcuteries
+        </button>
+      </div>
+
+      <!-- Contenu Vins -->
+      <div id="menu-vins" class="menu-category">
+        <h3 class="text-3xl font-display font-bold text-accent mb-12 text-center">🍷 Sélection du Sommelier</h3>
+        
+        <!-- Vins Bordeaux -->
+        <div class="mb-16">
+          <h4 class="text-2xl font-elegant font-bold text-white mb-8 flex items-center gap-3">
+            <span class="w-12 h-[2px] bg-accent"></span>
+            Bordeaux
+          </h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="menu-card wine-card bg-bg-card rounded-2xl overflow-hidden border border-white/10">
+              <div class="wine-card-image h-64">
+                <img alt="Château Margaux" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1cJCjDURVW5R-Im3nnM7Jk3NkC9pIQZGpUZDKz_pG-r3BM-yJdUBeyGQrVluMgNlnualS1eKMD6SuNOWMZm0xQMOSnRqLGbRi6IYSyEBaNhiMEACL6AuEjmD1pE6_sluaOd4TjS9CogpRwdJIoogx9500Yf7ocU97vgPpDeiFRFsu4NZ06WBrraXThXKdrPdNigrdIjx7XclmtBvvTU7_wN1WrYHFMK2Czyvlsepay5Z1sw68b5gUcuE-ew1hjyppLyfz4gaS0w" />
+              </div>
+              <div class="p-6">
+                <div class="badge bg-primary/20 text-primary mb-3">Rouge</div>
+                <h5 class="text-xl font-display font-bold text-white mb-2">Château Margaux</h5>
+                <p class="text-sm font-elegant italic text-accent mb-3">Premier Grand Cru Classé — 2015</p>
+                <p class="text-text-muted text-sm mb-4">Élégance et complexité d'un grand Margaux</p>
+                <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                  <span class="text-2xl font-bold text-accent">565,000 FCFA</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="menu-card wine-card bg-bg-card rounded-2xl overflow-hidden border border-white/10">
+              <div class="wine-card-image h-64">
+                <img alt="Château Pichon Longueville" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400" />
+              </div>
+              <div class="p-6">
+                <div class="badge bg-primary/20 text-primary mb-3">Rouge</div>
+                <h5 class="text-xl font-display font-bold text-white mb-2">Pichon Longueville Baron</h5>
+                <p class="text-sm font-elegant italic text-accent mb-3">Pauillac — 2016</p>
+                <p class="text-text-muted text-sm mb-4">Puissance et finesse d'un grand Pauillac</p>
+                <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                  <span class="text-2xl font-bold text-accent">380,000 FCFA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vins Bourgogne -->
+        <div class="mb-16">
+          <h4 class="text-2xl font-elegant font-bold text-white mb-8 flex items-center gap-3">
+            <span class="w-12 h-[2px] bg-accent"></span>
+            Bourgogne
+          </h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="menu-card wine-card bg-bg-card rounded-2xl overflow-hidden border border-white/10">
+              <div class="wine-card-image h-64">
+                <img alt="Puligny-Montrachet" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj16pARineTt9S_Ia-zdoVl99H1GQHoBzf5MfkemF6HwhpWtlxUGsQcswxbc-X5gufN4NmOentSl5p-6NTR3sJokZ5xcZQ_f9OoSJnvCnnQfBeIRZGIBpToGLxtHyTZHW5CJXq-HTgMvfgpemJ23w4sZHA3dYOtfPmXk6YhVi1F3CsgkajFGtFoDEqNEKplzjA9GrJm7pj5FDiQifzRfFmGj4atj-QnqlGqMoh3M8q3YNdvVeMSinqAGgEwydhpdvTEpWd3PjdRw" />
+              </div>
+              <div class="p-6">
+                <div class="badge bg-accent/20 text-accent mb-3">Blanc</div>
+                <h5 class="text-xl font-display font-bold text-white mb-2">Puligny-Montrachet</h5>
+                <p class="text-sm font-elegant italic text-accent mb-3">Domaine Leflaive — 2018</p>
+                <p class="text-text-muted text-sm mb-4">Minéralité et élégance d'un grand blanc</p>
+                <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                  <span class="text-2xl font-bold text-accent">190,000 FCFA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vins Italiens -->
+        <div>
+          <h4 class="text-2xl font-elegant font-bold text-white mb-8 flex items-center gap-3">
+            <span class="w-12 h-[2px] bg-accent"></span>
+            Italie
+          </h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="menu-card wine-card bg-bg-card rounded-2xl overflow-hidden border border-white/10">
+              <div class="wine-card-image h-64">
+                <img alt="Sassicaia" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv5wOz3uEZWeEKt3arHyWbvNLG2XNDEJD9lLVIko_WLy1OMtrAKkIOmECSaesWM8nPeFeaSbza4ve9_d-PebWjSL2uXGIA3W10Du13CeG598Nuv1b0AtvZCZwUXHQfZWUkAoM6S0Ed6zXXtv-wLms3gBwX1ZIp48vO5J-Oku37di43U6keEaiFZYGy73BtTWSyuyUelXjMA8mhBvXKAS7Gh1h4PaHCP8ii6wfk0O66b3697ALj1i33530CgGKNah0_EpDIepu8bg" />
+              </div>
+              <div class="p-6">
+                <div class="badge bg-primary/20 text-primary mb-3">Rouge</div>
+                <h5 class="text-xl font-display font-bold text-white mb-2">Sassicaia</h5>
+                <p class="text-sm font-elegant italic text-accent mb-3">Bolgheri, Tenuta San Guido — 2016</p>
+                <p class="text-text-muted text-sm mb-4">L'excellence toscane</p>
+                <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                  <span class="text-2xl font-bold text-accent">285,000 FCFA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contenu Plats -->
+      <div id="menu-plats" class="menu-category hidden">
+        <h3 class="text-3xl font-display font-bold text-accent mb-12 text-center">🍽️ Nos Plats Signatures</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+          <!-- Entrées -->
+          <div>
+            <h4 class="text-2xl font-elegant font-bold text-white mb-6 flex items-center gap-3">
+              <span class="w-10 h-[2px] bg-accent"></span>
+              Entrées
+            </h4>
+            <div class="space-y-6">
+              <div class="menu-card bg-bg-card p-6 rounded-xl border border-white/10">
+                <div class="flex justify-between items-start mb-2">
+                  <h5 class="text-lg font-display font-bold text-white">Foie Gras Mi-Cuit</h5>
+                  <span class="text-xl font-bold text-accent">18,000</span>
+                </div>
+                <p class="text-text-muted text-sm leading-relaxed">Confiture de figues, pain brioché toasté</p>
+              </div>
+              
+              <div class="menu-card bg-bg-card p-6 rounded-xl border border-white/10">
+                <div class="flex justify-between items-start mb-2">
+                  <h5 class="text-lg font-display font-bold text-white">Carpaccio de Saint-Jacques</h5>
+                  <span class="text-xl font-bold text-accent">16,500</span>
+                </div>
+                <p class="text-text-muted text-sm leading-relaxed">Huile de truffe, citron vert, fleur de sel</p>
+              </div>
+              
+              <div class="menu-card bg-bg-card p-6 rounded-xl border border-white/10">
+                <div class="flex justify-between items-start mb-2">
+                  <h5 class="text-lg font-display font-bold text-white">Velouté de Champignons</h5>
+                  <span class="text-xl font-bold text-accent">12,000</span>
+                </div>
+                <p class="text-text-muted text-sm leading-relaxed">Crème de cèpes, croûtons à l'ail</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Plats Principaux -->
+          <div>
+            <h4 class="text-2xl font-elegant font-bold text-white mb-6 flex items-center gap-3">
+              <span class="w-10 h-[2px] bg-accent"></span>
+              Plats Principaux
+            </h4>
+            <div class="space-y-6">
+              <div class="menu-card bg-bg-card p-6 rounded-xl border border-white/10">
+                <div class="flex justify-between items-start mb-2">
+                  <h5 class="text-lg font-display font-bold text-white">Filet de Bœuf Rossini</h5>
+                  <span class="text-xl font-bold text-accent">32,000</span>
+                </div>
+                <p class="text-text-muted text-sm leading-relaxed">Foie gras poêlé, sauce Périgueux, légumes de saison</p>
+              </div>
+              
+              <div class="menu-card bg-bg-card p-6 rounded-xl border border-white/10">
+                <div class="flex justify-between items-start mb-2">
+                  <h5 class="text-lg font-display font-bold text-white">Gambas Flambées au Cognac</h5>
+                  <span class="text-xl font-bold text-accent">28,000</span>
+                </div>
+                <p class="text-text-muted text-sm leading-relaxed">Risotto crémeux aux champignons</p>
+              </div>
+              
+              <div class="menu-card bg-bg-card p-6 rounded-xl border border-white/10">
+                <div class="flex justify-between items-start mb-2">
+                  <h5 class="text-lg font-display font-bold text-white">Magret de Canard</h5>
+                  <span class="text-xl font-bold text-accent">26,000</span>
+                </div>
+                <p class="text-text-muted text-sm leading-relaxed">Sauce aux cerises noires, gratin dauphinois</p>
+              </div>
+              
+              <div class="menu-card bg-bg-card p-6 rounded-xl border border-white/10">
+                <div class="flex justify-between items-start mb-2">
+                  <h5 class="text-lg font-display font-bold text-white">Loup de Mer Entier</h5>
+                  <span class="text-xl font-bold text-accent">35,000</span>
+                </div>
+                <p class="text-text-muted text-sm leading-relaxed">Rôti au four, beurre blanc aux herbes fraîches</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="mt-12">
+          <h4 class="text-2xl font-elegant font-bold text-white mb-6 flex items-center gap-3 justify-center">
+            <span class="w-10 h-[2px] bg-accent"></span>
+            Desserts
+            <span class="w-10 h-[2px] bg-accent"></span>
+          </h4>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="menu-card bg-bg-card p-6 rounded-xl border border-white/10 text-center">
+              <h5 class="text-lg font-display font-bold text-white mb-2">Crème Brûlée</h5>
+              <p class="text-text-muted text-sm mb-3">À la vanille de Madagascar</p>
+              <span class="text-xl font-bold text-accent">8,500 FCFA</span>
+            </div>
+            <div class="menu-card bg-bg-card p-6 rounded-xl border border-white/10 text-center">
+              <h5 class="text-lg font-display font-bold text-white mb-2">Fondant au Chocolat</h5>
+              <p class="text-text-muted text-sm mb-3">Glace vanille, coulis de fruits rouges</p>
+              <span class="text-xl font-bold text-accent">9,000 FCFA</span>
+            </div>
+            <div class="menu-card bg-bg-card p-6 rounded-xl border border-white/10 text-center">
+              <h5 class="text-lg font-display font-bold text-white mb-2">Tarte Tatin</h5>
+              <p class="text-text-muted text-sm mb-3">Pommes caramélisées, chantilly</p>
+              <span class="text-xl font-bold text-accent">8,000 FCFA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contenu Fromages -->
+      <div id="menu-fromages" class="menu-category hidden">
+        <h3 class="text-3xl font-display font-bold text-accent mb-12 text-center">🧀 Plateau de Fromages</h3>
+        <div class="max-w-4xl mx-auto">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="menu-card bg-bg-card p-8 rounded-2xl border border-white/10">
+              <h5 class="text-2xl font-display font-bold text-white mb-4">Sélection Française</h5>
+              <ul class="space-y-3 text-text-secondary">
+                <li class="flex justify-between"><span>• Comté 24 mois</span><span class="text-accent font-semibold">4,500</span></li>
+                <li class="flex justify-between"><span>• Roquefort AOP</span><span class="text-accent font-semibold">5,000</span></li>
+                <li class="flex justify-between"><span>• Camembert de Normandie</span><span class="text-accent font-semibold">4,000</span></li>
+                <li class="flex justify-between"><span>• Brie de Meaux</span><span class="text-accent font-semibold">4,200</span></li>
+                <li class="flex justify-between"><span>• Saint-Nectaire fermier</span><span class="text-accent font-semibold">4,800</span></li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-white/10 text-center">
+                <p class="text-white font-bold text-lg mb-1">Plateau Dégustation (5 fromages)</p>
+                <span class="text-2xl font-bold text-accent">18,000 FCFA</span>
+              </div>
+            </div>
+            
+            <div class="menu-card bg-bg-card p-8 rounded-2xl border border-white/10">
+              <h5 class="text-2xl font-display font-bold text-white mb-4">Accompagnements</h5>
+              <ul class="space-y-3 text-text-secondary">
+                <li>• Pain aux noix</li>
+                <li>• Confiture de figues</li>
+                <li>• Miel de lavande</li>
+                <li>• Fruits secs (noix, raisins)</li>
+                <li>• Mesclun de salade</li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-white/10">
+                <p class="text-text-muted text-sm italic">Tous nos fromages sont importés de France et conservés dans nos caves à température contrôlée.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contenu Charcuteries -->
+      <div id="menu-charcuteries" class="menu-category hidden">
+        <h3 class="text-3xl font-display font-bold text-accent mb-12 text-center">🥓 Charcuterie Française</h3>
+        <div class="max-w-4xl mx-auto">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="menu-card bg-bg-card p-8 rounded-2xl border border-white/10">
+              <h5 class="text-2xl font-display font-bold text-white mb-4">Sélection du Chef</h5>
+              <ul class="space-y-3 text-text-secondary">
+                <li class="flex justify-between"><span>• Jambon de Bayonne 18 mois</span><span class="text-accent font-semibold">6,000</span></li>
+                <li class="flex justify-between"><span>• Saucisson sec pur porc</span><span class="text-accent font-semibold">4,500</span></li>
+                <li class="flex justify-between"><span>• Pâté de campagne maison</span><span class="text-accent font-semibold">5,000</span></li>
+                <li class="flex justify-between"><span>• Rillettes du Mans</span><span class="text-accent font-semibold">4,800</span></li>
+                <li class="flex justify-between"><span>• Terrine de canard au porto</span><span class="text-accent font-semibold">5,500</span></li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-white/10 text-center">
+                <p class="text-white font-bold text-lg mb-1">Plateau Dégustation (5 pièces)</p>
+                <span class="text-2xl font-bold text-accent">22,000 FCFA</span>
+              </div>
+            </div>
+            
+            <div class="menu-card bg-bg-card p-8 rounded-2xl border border-white/10">
+              <h5 class="text-2xl font-display font-bold text-white mb-4">Accompagnements</h5>
+              <ul class="space-y-3 text-text-secondary">
+                <li>• Pain de campagne artisanal</li>
+                <li>• Cornichons français</li>
+                <li>• Moutarde de Dijon</li>
+                <li>• Beurre demi-sel</li>
+                <li>• Pickles de légumes</li>
+              </ul>
+              <div class="mt-6 pt-6 border-t border-white/10">
+                <p class="text-text-muted text-sm italic">Toutes nos charcuteries sont importées directement de France et sélectionnées par notre chef.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Réservations -->
+  <section id="reservations" class="py-24 md:py-32 px-4 sm:px-6 lg:px-8 bg-bg-card section-hidden">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-accent uppercase tracking-[0.3em] text-sm font-bold block mb-4">Réservation</span>
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">👉 Réserver une Table</h2>
+        <p class="text-text-secondary max-w-2xl mx-auto text-lg">
+          Vivez une expérience gastronomique inoubliable. Réservez votre table dès maintenant.
+        </p>
+      </div>
+
+      <div class="bg-bg-dark rounded-3xl p-8 md:p-12 border border-white/10 shadow-2xl">
+        <form id="reservation-form" class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-white font-semibold mb-2">Nom complet *</label>
+              <input type="text" required class="w-full px-4 py-3 rounded-lg text-black" placeholder="Votre nom" />
+            </div>
+            <div>
+              <label class="block text-white font-semibold mb-2">Téléphone *</label>
+              <input type="tel" required class="w-full px-4 py-3 rounded-lg text-black" placeholder="+228..." />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-white font-semibold mb-2">Email</label>
+            <input type="email" class="w-full px-4 py-3 rounded-lg text-black" placeholder="votre@email.com" />
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div>
+              <label class="block text-white font-semibold mb-2">Date *</label>
+              <input type="date" required class="w-full px-4 py-3 rounded-lg text-black" />
+            </div>
+            <div>
+              <label class="block text-white font-semibold mb-2">Heure *</label>
+              <select required class="w-full px-4 py-3 rounded-lg text-black">
+                <option value="">Choisir...</option>
+                <option value="11:00">11:00</option>
+                <option value="11:30">11:30</option>
+                <option value="12:00">12:00</option>
+                <option value="12:30">12:30</option>
+                <option value="13:00">13:00</option>
+                <option value="13:30">13:30</option>
+                <option value="14:00">14:00</option>
+                <option value="18:00">18:00</option>
+                <option value="18:30">18:30</option>
+                <option value="19:00">19:00</option>
+                <option value="19:30">19:30</option>
+                <option value="20:00">20:00</option>
+                <option value="20:30">20:30</option>
+                <option value="21:00">21:00</option>
+                <option value="21:30">21:30</option>
+                <option value="22:00">22:00</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-white font-semibold mb-2">Personnes *</label>
+              <select required class="w-full px-4 py-3 rounded-lg text-black">
+                <option value="">Nombre</option>
+                <option value="1">1 personne</option>
+                <option value="2">2 personnes</option>
+                <option value="3">3 personnes</option>
+                <option value="4">4 personnes</option>
+                <option value="5">5 personnes</option>
+                <option value="6">6 personnes</option>
+                <option value="7">7 personnes</option>
+                <option value="8">8+ personnes</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-white font-semibold mb-2">Demandes spéciales (optionnel)</label>
+            <textarea rows="4" class="w-full px-4 py-3 rounded-lg text-black" placeholder="Allergies, préférences de placement, occasion spéciale..."></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-primary hover:bg-primary-light text-white py-4 rounded-lg font-bold text-lg transition-all hover:scale-[1.02] active:scale-95 shadow-lg shadow-primary/30">
+            Confirmer la Réservation
+          </button>
+
+          <p class="text-center text-text-muted text-sm">
+            Ou appelez-nous au <a href="tel:+22822208515" class="text-accent hover:underline font-semibold">+228 22 20 85 15</a>
+          </p>
+        </form>
+      </div>
+
+      <!-- Horaires d'ouverture -->
+      <div class="mt-16 bg-bg-dark rounded-2xl p-8 border border-accent/20">
+        <h3 class="text-2xl font-display font-bold text-white mb-6 text-center">⏰ Horaires d'Ouverture</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+          <div class="text-center p-4">
+            <p class="text-accent font-bold mb-2">Mardi – Samedi</p>
+            <p class="text-white">11h – 15h</p>
+            <p class="text-white">18h – 23h</p>
+          </div>
+          <div class="text-center p-4">
+            <p class="text-text-muted font-bold mb-2">Dimanche – Lundi</p>
+            <p class="text-text-muted">Fermé</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Galerie & Avis -->
+  <section id="galerie" class="py-24 md:py-32 px-4 sm:px-6 lg:px-8 bg-bg-dark section-hidden">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-accent uppercase tracking-[0.3em] text-sm font-bold block mb-4">Galerie</span>
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">L'Expérience Visuelle</h2>
+        <p class="text-text-secondary max-w-2xl mx-auto text-lg">
+          Découvrez l'ambiance élégante de notre restaurant et nos créations culinaires
+        </p>
+      </div>
+
+      <!-- Galerie Photos -->
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-20">
+        <div class="aspect-square rounded-2xl overflow-hidden group cursor-pointer">
+          <img alt="Intérieur du restaurant" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH5-x4TyGosaLfpv2TgebAvDKVkWX2zI3ECzKBfuXMN2PLHLLeO8vmk54sm6ELnsK2KW2qmKcCITSK8P0xZ43r681IVltB0P-xmd5IGwn87Fh6FbGKX7reThTWYwb1wU1uzjYXf6O77VxzfG7kVopEn5k1PPIL7rlDAY5Ki5vDZSIm9Jvp3FbXSWfN5mGDLXxpVIHQbqP39r6x3a0B9pcDUBg6vwYphdB2WsV68FZaihm8ydhRyKG_8Chkod0cUuVfZxZjEucZAQ" />
+        </div>
+        <div class="aspect-square rounded-2xl overflow-hidden group cursor-pointer">
+          <img alt="Plat gastronomique" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhaBoJ0grzdIZL6I55zXHRmVRe6KcvNg9PC13QmtxMloKDBa875FISyk7V7uwb4KchtsPYyk4IeA8TRHyBHCVwRltb_0ZgjL0XT8b2MSPDdmLwZiZFlS1C_rk48SEm3qHoXagnyqs8vsmjF8SjF53fgEw4WX0C4eXdicQN5PJAk3t6mRhvQTnQKIjnbbqwmHI-poy98oFi_OG8NjU8cSpTeaJbkjKhAFUvMe2uyz007JCFZXfKGvUqT6oSRQtvjkz5PZZGfwZ3fg" />
+        </div>
+        <div class="aspect-square rounded-2xl overflow-hidden group cursor-pointer">
+          <img alt="Cave à vins" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBtpwo5hrULHpRXmOeZCk8eeV7r0cZdEGkfobnlwDn-FvNLf4QwaxbUBWMSrdQngRevU8mYrqUgcsaEVDWvEKBQc-pDVUq2hweaehy4Docs9sM288gFEKstcsqy5TNXBB_8IZfCfwQqY3xBGekcIF-QfYm2XaD1MRdiFlxVmUHOFRhneZE_A0mBhWKbeJIB-_XHQp5nzQe-Ql-b8XLbuM7SHGA_tNUBhCMgJWy3yZY5UNhl8NDhslGPHzrqT0Jb0HI1i-1J0leHA" />
+        </div>
+        <div class="aspect-square rounded-2xl overflow-hidden group cursor-pointer">
+          <img alt="Vin rouge" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=500" />
+        </div>
+        <div class="aspect-square rounded-2xl overflow-hidden group cursor-pointer">
+          <img alt="Terrasse" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500" />
+        </div>
+        <div class="aspect-square rounded-2xl overflow-hidden group cursor-pointer">
+          <img alt="Fromages" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=500" />
+        </div>
+      </div>
+
+      <!-- Avis Clients -->
+      <div class="bg-bg-card rounded-3xl p-12 border border-white/10">
+        <div class="text-center mb-12">
+          <h3 class="text-3xl font-display font-bold text-white mb-4">Ce que disent nos clients</h3>
+          <div class="flex items-center justify-center gap-2 mb-2">
+            <span class="text-accent text-5xl">★★★★★</span>
+          </div>
+          <p class="text-accent font-bold text-xl">4,5 / 5 sur TripAdvisor</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-bg-dark p-6 rounded-2xl border border-white/5">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white font-bold">
+                JP
+              </div>
+              <div>
+                <h4 class="text-white font-bold">Jean-Pierre K.</h4>
+                <div class="text-accent text-sm">★★★★★</div>
+              </div>
+            </div>
+            <p class="text-text-secondary italic leading-relaxed">
+              "Un service impeccable et une cave d'exception. Le mélange des saveurs est tout simplement divin. Le meilleur endroit à Lomé pour les amateurs de vin."
+            </p>
+          </div>
+
+          <div class="bg-bg-dark p-6 rounded-2xl border border-white/5">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white font-bold">
+                SM
+              </div>
+              <div>
+                <h4 class="text-white font-bold">Sophie M.</h4>
+                <div class="text-accent text-sm">★★★★★</div>
+              </div>
+            </div>
+            <p class="text-text-secondary italic leading-relaxed">
+              "Ambiance élégante, cuisine raffinée. Les plats sont une véritable œuvre d'art. Une expérience gastronomique inoubliable!"
+            </p>
+          </div>
+
+          <div class="bg-bg-dark p-6 rounded-2xl border border-white/5">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white font-bold">
+                AD
+              </div>
+              <div>
+                <h4 class="text-white font-bold">Antoine D.</h4>
+                <div class="text-accent text-sm">★★★★☆</div>
+              </div>
+            </div>
+            <p class="text-text-secondary italic leading-relaxed">
+              "Excellent restaurant! Le filet de bœuf Rossini est à tomber. Service professionnel et attentionné. Je recommande vivement."
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Contact -->
+  <section id="contact" class="py-24 md:py-32 px-4 sm:px-6 lg:px-8 bg-bg-card section-hidden">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-accent uppercase tracking-[0.3em] text-sm font-bold block mb-4">Contact</span>
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">Où Nous Trouver</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Informations -->
+        <div class="space-y-8">
+          <div class="bg-bg-dark p-8 rounded-2xl border border-white/10">
+            <h3 class="text-2xl font-display font-bold text-white mb-6">Coordonnées</h3>
+            <div class="space-y-6">
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-accent text-3xl mt-1">location_on</span>
+                <div>
+                  <p class="text-white font-semibold mb-1">Adresse</p>
+                  <p class="text-text-secondary">100 Boulevard du 13 Janvier<br/>Lomé, Togo</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-accent text-3xl mt-1">call</span>
+                <div>
+                  <p class="text-white font-semibold mb-1">Téléphone</p>
+                  <a href="tel:+22822208515" class="text-text-secondary hover:text-accent transition-colors">+228 22 20 85 15</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-accent text-3xl mt-1">schedule</span>
+                <div>
+                  <p class="text-white font-semibold mb-1">Horaires</p>
+                  <p class="text-text-secondary">
+                    <strong>Mardi – Samedi</strong><br/>
+                    11h – 15h | 18h – 23h<br/>
+                    <span class="text-text-muted">Fermé Dimanche & Lundi</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Réseaux sociaux -->
+          <div class="bg-bg-dark p-8 rounded-2xl border border-white/10">
+            <h3 class="text-2xl font-display font-bold text-white mb-6">Suivez-nous</h3>
+            <div class="flex gap-4">
+              <a href="#" class="w-14 h-14 rounded-full bg-accent/90 hover:bg-accent flex items-center justify-center transition-all hover:scale-110">
+                <svg class="w-6 h-6 text-bg-dark" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="#" class="w-14 h-14 rounded-full bg-accent/90 hover:bg-accent flex items-center justify-center transition-all hover:scale-110">
+                <svg class="w-6 h-6 text-bg-dark" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.919-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.919.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte Google Maps -->
+        <div class="h-[500px] rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3967.0234886947434!2d1.2132!3d6.1312!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMDcnNTIuMyJOIDHCsDEyJzQ3LjUiRQ!5e0!3m2!1sfr!2stg!4v1234567890"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-bg-dark border-t border-white/10 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        <!-- Colonne 1 -->
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <span class="material-symbols-outlined text-accent text-3xl">wine_bar</span>
+            <h3 class="text-xl font-display font-bold text-white">La Route des Vins</h3>
+          </div>
+          <p class="text-text-muted text-sm leading-relaxed">
+            Restaurant français & bar à vins premium à Lomé, offrant une expérience gastronomique raffinée.
+          </p>
+        </div>
+
+        <!-- Colonne 2 -->
+        <div>
+          <h4 class="text-accent font-display font-bold text-sm uppercase tracking-wider mb-4">Navigation</h4>
+          <ul class="space-y-2">
+            <li><a href="#accueil" class="text-text-secondary hover:text-accent transition-colors text-sm">Accueil</a></li>
+            <li><a href="#menu" class="text-text-secondary hover:text-accent transition-colors text-sm">Menu</a></li>
+            <li><a href="#reservations" class="text-text-secondary hover:text-accent transition-colors text-sm">Réservations</a></li>
+            <li><a href="#galerie" class="text-text-secondary hover:text-accent transition-colors text-sm">Galerie</a></li>
+            <li><a href="#about" class="text-text-secondary hover:text-accent transition-colors text-sm">À propos</a></li>
+            <li><a href="#contact" class="text-text-secondary hover:text-accent transition-colors text-sm">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 3 -->
+        <div>
+          <h4 class="text-accent font-display font-bold text-sm uppercase tracking-wider mb-4">Contact</h4>
+          <ul class="space-y-3 text-sm text-text-secondary">
+            <li class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-accent text-lg mt-0.5">location_on</span>
+              <span>100 Boulevard du 13 Janvier, Lomé</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-accent text-lg">call</span>
+              <a href="tel:+22822208515" class="hover:text-accent transition-colors">+228 22 20 85 15</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Colonne 4 -->
+        <div>
+          <h4 class="text-accent font-display font-bold text-sm uppercase tracking-wider mb-4">Horaires</h4>
+          <p class="text-text-secondary text-sm mb-3">
+            <strong class="text-white">Mardi – Samedi</strong><br/>
+            11h – 15h<br/>
+            18h – 23h
+          </p>
+          <p class="text-text-muted text-sm">
+            Fermé Dimanche & Lundi
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-text-muted text-sm">© 2026 La Route des Vins. Tous droits réservés.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-text-muted hover:text-accent text-sm transition-colors">Mentions légales</a>
+          <a href="#" class="text-text-muted hover:text-accent text-sm transition-colors">Confidentialité</a>
+          <a href="#" class="text-text-muted hover:text-accent text-sm transition-colors">CGU</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ==================== NAVIGATION ====================
+    const navbar = document.getElementById('navbar');
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileIcon = mobileMenuBtn.querySelector('.material-symbols-outlined');
+    
+    // Navbar sticky au scroll
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 100) {
+        navbar.classList.add('bg-bg-dark/95', 'backdrop-blur-lg', 'border-b', 'border-primary/20', 'shadow-lg');
+        navbar.classList.remove('bg-transparent');
+      } else {
+        navbar.classList.remove('bg-bg-dark/95', 'backdrop-blur-lg', 'border-b', 'border-primary/20', 'shadow-lg');
+        navbar.classList.add('bg-transparent');
+      }
+    });
+    
+    // Toggle menu mobile
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        mobileIcon.textContent = 'close';
+      } else {
+        mobileMenu.classList.add('hidden');
+        mobileIcon.textContent = 'menu';
+      }
+    });
+    
+    // Fermer le menu mobile au clic sur un lien
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileIcon.textContent = 'menu';
+      });
+    });
+    
+    // Smooth scroll pour tous les liens
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const offsetTop = target.offsetTop - 80;
+          window.scrollTo({
+            top: offsetTop,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+    
+    // Active link highlighting
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      
+      navLinks.forEach(link => {
+        link.classList.remove('text-accent');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('text-accent');
+        }
+      });
+    });
+    
+    // ==================== MENU CATEGORIES ====================
+    function showMenuCategory(category) {
+      // Cacher toutes les catégories
+      document.querySelectorAll('.menu-category').forEach(cat => {
+        cat.classList.add('hidden');
+      });
+      
+      // Afficher la catégorie sélectionnée
+      document.getElementById(`menu-${category}`).classList.remove('hidden');
+      
+      // Mettre à jour les boutons
+      document.querySelectorAll('.menu-tab-btn').forEach(btn => {
+        btn.classList.remove('active', 'bg-primary', 'text-white');
+        btn.classList.add('bg-bg-card', 'text-text-secondary');
+      });
+      
+      const activeBtn = document.querySelector(`[data-category="${category}"]`);
+      activeBtn.classList.add('active', 'bg-primary', 'text-white');
+      activeBtn.classList.remove('bg-bg-card', 'text-text-secondary');
+    }
+    
+    // Style initial des boutons du menu
+    document.querySelectorAll('.menu-tab-btn').forEach(btn => {
+      if (!btn.classList.contains('active')) {
+        btn.classList.add('bg-bg-card', 'text-text-secondary', 'hover:bg-bg-dark');
+      } else {
+        btn.classList.add('bg-primary', 'text-white');
+      }
+    });
+    
+    // ==================== FORMULAIRE DE RÉSERVATION ====================
+    const reservationForm = document.getElementById('reservation-form');
+    
+    reservationForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      
+      // Récupérer les données du formulaire
+      const formData = new FormData(reservationForm);
+      const data = Object.fromEntries(formData);
+      
+      // Simuler l'envoi (en production, envoyer à un backend)
+      console.log('Réservation:', data);
+      
+      // Afficher un message de confirmation
+      const confirmationMessage = document.createElement('div');
+      confirmationMessage.className = 'fixed top-24 right-4 bg-primary text-white px-6 py-4 rounded-lg shadow-2xl z-50 animate-fade-in';
+      confirmationMessage.innerHTML = `
+        <div class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-2xl">check_circle</span>
+          <div>
+            <p class="font-bold">Réservation reçue !</p>
+            <p class="text-sm">Nous vous confirmerons par téléphone.</p>
+          </div>
+        </div>
+      `;
+      
+      document.body.appendChild(confirmationMessage);
+      
+      // Retirer le message après 5 secondes
+      setTimeout(() => {
+        confirmationMessage.remove();
+      }, 5000);
+      
+      // Réinitialiser le formulaire
+      reservationForm.reset();
+    });
+    
+    // Définir la date minimale à aujourd'hui
+    const dateInput = document.querySelector('input[type="date"]');
+    if (dateInput) {
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.min = today;
+    }
+    
+    // ==================== SECTION REVEAL ON SCROLL ====================
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -100px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('section-visible');
+          entry.target.classList.remove('section-hidden');
+        }
+      });
+    }, observerOptions);
+    
+    document.querySelectorAll('.section-hidden').forEach(el => observer.observe(el));
+    
+    // ==================== GALERIE LIGHTBOX (optionnel) ====================
+    const galleryImages = document.querySelectorAll('#galerie .aspect-square');
+    
+    galleryImages.forEach(img => {
+      img.addEventListener('click', () => {
+        const imgSrc = img.querySelector('img').src;
+        
+        // Créer la lightbox
+        const lightbox = document.createElement('div');
+        lightbox.className = 'fixed inset-0 bg-black/90 z-[9999] flex items-center justify-center p-4 cursor-pointer animate-fade-in';
+        lightbox.innerHTML = `
+          <div class="relative max-w-5xl max-h-[90vh]">
+            <img src="${imgSrc}" alt="Galerie" class="w-full h-full object-contain rounded-lg" />
+            <button class="absolute top-4 right-4 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center transition-colors">
+              <span class="material-symbols-outlined text-white text-2xl">close</span>
+            </button>
+          </div>
+        `;
+        
+        document.body.appendChild(lightbox);
+        document.body.style.overflow = 'hidden';
+        
+        // Fermer au clic
+        lightbox.addEventListener('click', (e) => {
+          if (e.target === lightbox || e.target.closest('button')) {
+            lightbox.remove();
+            document.body.style.overflow = '';
+          }
+        });
+        
+        // Fermer avec Échap
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && lightbox) {
+            lightbox.remove();
+            document.body.style.overflow = '';
+          }
+        });
+      });
+    });
+    
+    // ==================== ANIMATIONS D'ENTRÉE ====================
+    // Animer les éléments au chargement
+    window.addEventListener('load', () => {
+      // Hero section
+      const heroElements = document.querySelectorAll('#accueil > div > *');
+      heroElements.forEach((el, index) => {
+        setTimeout(() => {
+          el.style.opacity = '0';
+          el.style.transform = 'translateY(20px)';
+          el.style.transition = 'all 0.6s ease';
+          
+          setTimeout(() => {
+            el.style.opacity = '1';
+            el.style.transform = 'translateY(0)';
+          }, 50);
+        }, index * 100);
+      });
+    });
+    
+    // ==================== SEO & ANALYTICS ====================
+    // Tracking des événements (à connecter à Google Analytics)
+    function trackEvent(category, action, label) {
+      console.log('Event:', category, action, label);
+      // En production: gtag('event', action, { event_category: category, event_label: label });
+    }
+    
+    // Tracker les clics sur réserver
+    document.querySelectorAll('a[href="#reservations"], button[href="#reservations"]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        trackEvent('Conversion', 'Click', 'Bouton Réserver');
+      });
+    });
+    
+    // Tracker les appels téléphoniques
+    document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+      link.addEventListener('click', () => {
+        trackEvent('Conversion', 'Click', 'Appel Téléphone');
+      });
+    });
+    
+    console.log('%c🍷 La Route des Vins', 'font-size: 24px; font-weight: bold; color: #8B1538;');
+    console.log('%cSite développé avec ❤️', 'font-size: 12px; color: #D4AF37;');
+  </script>
+</body>
+</html>
